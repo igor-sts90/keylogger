@@ -37,5 +37,8 @@ Este e um projeto desevolvido com fins exclusivos *fins educacionaias*
    --GERENCIADOR DE SENHA--
    --TECLADOS VIRTUAIS--
    --ANTIVIRUS ATUALIZADOS--
-   ---
---
+   ---------------------------------------------------
+# ATUALIZAÇÃO 🆕
+ -- AGORA O KEYLOGGER TEM A FUNÇÃO DE REGISTRA QUANTAS TECLAS FORAM DIGITADAS
+ 
+  
